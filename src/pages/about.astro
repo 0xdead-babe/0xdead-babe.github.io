@@ -1,0 +1,23 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+
+const meta = {
+	description: "About 0xdead-babe and this site.",
+	title: "About",
+};
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-12">About</h1>
+	<div class="prose max-w-none">
+		<p>
+			I'm 0xdead-babe. I write about engineering, security, and what I learn while building
+			and investigating systems.
+		</p>
+		<p>
+			This site is a home for detailed writeups and selected work. Browse the{" "}
+			<a href="/posts/">blog</a>, explore the <a href="/archive/">archive</a>, or see my{" "}
+			<a href="https://github.com/0xdead-babe">GitHub profile</a>.
+		</p>
+	</div>
+</PageLayout>

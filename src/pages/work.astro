@@ -1,0 +1,27 @@
+---
+import { getCollection } from "astro:content";
+import PageLayout from "@/layouts/Base.astro";
+
+const projects = (await getCollection("project")).sort(
+	(a, b) => b.data.date.getTime() - a.data.date.getTime(),
+);
+---
+
+<PageLayout meta={{ title: "Work", description: "Selected projects and experiments." }}>
+	<h1 class="title mb-12">Work</h1>
+	{projects.length > 0 ? (
+		<ul class="space-y-8" role="list">
+			{projects.map((project) => (
+				<li>
+					<h2 class="title mb-2 text-xl"><a class="cactus-link" href={`/work/${project.id}/`}>{project.data.title}</a></h2>
+					<p class="text-muted leading-8">{project.data.summary}</p>
+				</li>
+			))}
+		</ul>
+	) : (
+		<p class="leading-8">
+			Selected projects and experiments will appear here as they are published. For now,{" "}
+			<a class="cactus-link" href="https://github.com/0xdead-babe">see my code on GitHub</a>.
+		</p>
+	)}
+</PageLayout>
