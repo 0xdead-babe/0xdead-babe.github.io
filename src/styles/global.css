@@ -1,4 +1,4 @@
-@layer theme, base, pagefind, components, utilities;
+@layer theme, base, components, utilities;
 
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/preflight.css" layer(base);
@@ -31,12 +31,12 @@
 @property --color-link {
 	syntax: "<color>";
 	inherits: true;
-	initial-value: oklch(55.44% 0.0431 185.69);
+	initial-value: oklch(51% 0.11 65);
 }
 @property --color-accent {
 	syntax: "<color>";
 	inherits: true;
-	initial-value: oklch(48% 0.12 205);
+	initial-value: oklch(51% 0.11 65);
 }
 @property --color-accent-2 {
 	syntax: "<color>";
@@ -46,7 +46,7 @@
 @property --color-quote {
 	syntax: "<color>";
 	inherits: true;
-	initial-value: oklch(48% 0.12 205);
+	initial-value: oklch(51% 0.11 65);
 }
 
 /* you could refactor below to use light-dark(), depending on your target audience */
@@ -54,10 +54,10 @@
 	--color-global-bg: oklch(98.48% 0 0);
 	--color-global-text: oklch(26.99% 0.0096 235.05);
 	--color-muted: oklch(44.6% 0.03 256.802);
-	--color-link: oklch(48% 0.12 205);
-	--color-accent: oklch(48% 0.12 205);
+	--color-link: oklch(51% 0.11 65);
+	--color-accent: oklch(51% 0.11 65);
 	--color-accent-2: oklch(18.15% 0 0);
-	--color-quote: oklch(48% 0.12 205);
+	--color-quote: oklch(51% 0.11 65);
 }
 
 @layer base {
@@ -75,10 +75,10 @@
 			--color-global-bg: oklch(20% 0.014 235);
 			--color-global-text: oklch(87% 0.008 220);
 			--color-muted: oklch(69% 0.02 225);
-			--color-link: oklch(78% 0.1 195);
-			--color-accent: oklch(78% 0.1 195);
+			--color-link: oklch(80% 0.11 75);
+			--color-accent: oklch(80% 0.11 75);
 			--color-accent-2: oklch(94.66% 0 0);
-			--color-quote: oklch(82% 0.08 195);
+			--color-quote: oklch(82% 0.08 75);
 		}
 
 		--color-mode-transition-duration: 300ms;

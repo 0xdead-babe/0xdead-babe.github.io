@@ -54,7 +54,7 @@ export default defineConfig({
 			],
 			start_url: "/",
 			background_color: "#141d22",
-			theme_color: "#65c7d6",
+			theme_color: "#e7b369",
 			display: "standalone",
 			config: {
 				insertFaviconLinks: false,

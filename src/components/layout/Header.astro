@@ -1,5 +1,4 @@
 ---
-import Search from "@/components/Search.astro";
 import ThemeToggle from "@/components/ThemeToggle.astro";
 import { menuLinks } from "@/site.config";
 import { siteConfig } from "../../site.config";
@@ -9,7 +8,7 @@ import { siteConfig } from "../../site.config";
 	<div class="flex sm:flex-col sm:items-start">
 		<a
 			aria-current={Astro.url.pathname === "/" ? "page" : false}
-			class="inline-flex items-center gap-2 sm:relative"
+			class="inline-flex items-center gap-2 sm:relative sm:gap-3"
 			href="/"
 		>
 			<span aria-hidden="true" class="sleeping-cat"></span>
@@ -17,14 +16,14 @@ import { siteConfig } from "../../site.config";
 		</a>
 		<nav
 			aria-label="Main"
-			class="bg-global-bg absolute -inset-x-4 top-12 hidden flex-col divide-y px-2 py-4 group-[.menu-open]:z-50 group-[.menu-open]:flex sm:static sm:z-auto sm:-ms-4 sm:mt-1 sm:flex sm:flex-row sm:divide-x sm:divide-y-0 sm:bg-transparent sm:p-0"
+			class="bg-global-bg absolute -inset-x-4 top-12 hidden flex-col divide-y px-2 py-4 group-[.menu-open]:z-50 group-[.menu-open]:flex sm:static sm:z-auto sm:ms-[57px] sm:mt-4 sm:flex sm:flex-row sm:divide-x sm:divide-y-0 sm:bg-transparent sm:p-0"
 			id="navigation-menu"
 		>
 			{
 				menuLinks.map((link) => (
 					<a
 						aria-current={Astro.url.pathname === link.path ? "page" : false}
-						class="text-accent px-2 py-4 font-semibold sm:px-4 sm:py-0 sm:underline-offset-2 sm:hover:underline"
+						class="text-accent px-2 py-4 font-semibold sm:px-4 sm:py-0 sm:underline-offset-2 sm:first:ps-0 sm:hover:underline"
 						href={link.path}
 					>
 						{link.title}
@@ -33,9 +32,8 @@ import { siteConfig } from "../../site.config";
 			}
 		</nav>
 	</div>
-	<Search />
 	<ThemeToggle />
-	<mobile-button>
+	<mobile-button class="mt-1.5 self-start">
 		<button
 			aria-expanded="false"
 			aria-haspopup="menu"
@@ -83,6 +81,10 @@ import { siteConfig } from "../../site.config";
 		background: url('/cat/sleeping6.png') center / contain no-repeat;
 		image-rendering: pixelated;
 		animation: cat-nap 12s steps(1, end) infinite;
+	}
+
+	@media (max-width: 639px) {
+		.sleeping-cat { transform: translateY(-5px); }
 	}
 
 	@keyframes cat-nap {

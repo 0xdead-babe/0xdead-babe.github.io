@@ -1,6 +1,6 @@
 # 0xdead-babe.github.io
 
-Personal writing and work site based on [Astro Cactus](https://github.com/chrismwilliams/astro-theme-cactus) (MIT license). The site uses a dark first teal palette and keeps the Bugv CTF writeup at `/posts/bugv-ctf/`. The original `/bugvctf.html` URL redirects there.
+Personal writing and work site based on [Astro Cactus](https://github.com/chrismwilliams/astro-theme-cactus) (MIT license). The site uses a dark first amber palette and keeps the Bugv CTF writeup at `/posts/bugv-ctf/`. The original `/bugvctf.html` URL redirects there.
 
 The animated sleeping cat and cat favicon use existing artwork from [Desktop-Cat](https://github.com/1ilit/Desktop-Cat) by day, under its MIT license. The license notice is in `public/cat/LICENSE`.
 
@@ -26,7 +26,7 @@ Add a Markdown or MDX file to `content/posts/`. For example:
 ```yaml
 ---
 title: "A useful post title"
-description: "A short summary of the article for the blog index and search results."
+description: "A short summary of the article for blog previews and social links."
 publishDate: 2026-12-02
 tags: [engineering, systems]
 ---
